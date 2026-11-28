@@ -2,6 +2,8 @@
 
 A web app that turns document images and PDFs into structured JSON with OpenAI's GPT-4o vision model, and compares two PDFs against each other.
 
+> **Proof of concept.** This is a demo built to explore document extraction and PDF comparison with a vision LLM. It is not production software: there is no authentication, results are not verified, and CORS is open for local development.
+
 - **Frontend:** React (Create React App), Axios, `react-pdf`
 - **Backend:** Python, FastAPI, PyMuPDF
 - **Model:** GPT-4o vision (configurable through `OPENAI_MODEL`)
