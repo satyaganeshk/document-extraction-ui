@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# User-uploaded documents must never be committed
+uploads/
+backend/uploads/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node
+node_modules/
+build/
+
+# OS / editors
+.DS_Store
+.vscode/
+.vs/
